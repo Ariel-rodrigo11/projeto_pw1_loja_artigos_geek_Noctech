@@ -32,5 +32,5 @@ O projeto foi planejado e desenvolvido seguindo as seguintes etapas:
 - **Inteligência Artificial (Gemini / ChatGPT):** A IA foi utilizada como uma assistente de programação para tirar dúvidas sobre a sintaxe do Bootstrap 5, auxiliar na estruturação da lógica do carrinho de compras com `localStorage` e revisar o código. O design, a identidade visual e a lógica de negócio foram definidos pelo autor.
 
 ## 5. Links do Projeto
-- **Link do Site (Vercel):** https://github.com/Ariel-rodrigo11/projeto_pw1_loja_artigos_geek_Noctech
-- **Link do Repositório (GitHub):** https://lojanoctech.vercel.app
+- **Link do Site (Vercel):** https://lojanoctech.vercel.app
+- **Link do Repositório (GitHub):** https://github.com/Ariel-rodrigo11/projeto_pw1_loja_artigos_geek_Noctech
